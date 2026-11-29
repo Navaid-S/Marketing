@@ -1,0 +1,18 @@
+---
+title: "RetailzPOS / Moolah Points — Daily Trending Topics Brief"
+subtitle: "November 29, 2026"
+---
+
+# Trending now — 3 topics with genuine brand angles
+
+| # | Trend | Source | Brand-twist content idea |
+|---|---|---|---|
+| 1 | **Electronic Greetings Day, today (Nov 29, 2026)** — a real, dated observance about sending digital messages to people you care about. | [National Day Calendar](https://nationaldaycalendar.com/november/days?week=5) | **Instagram/Facebook post tied to Moolah Points' SMS/email feature.** "It's Electronic Greetings Day — if it's been a while since you sent your regulars anything besides a receipt, today's a good excuse to send a quick 'thanks for being a regular' text through Moolah Points." Ties a real observance directly to an underused feature, not a generic greeting-card post. |
+| 2 | **Verizon Business's SMB holiday survey (fielded Oct 30–Nov 9, 2026) found 84% of small business owners would welcome relief from at least one day-to-day responsibility during the holidays**, and 51% report being at least moderately stressed about rising costs and tariffs. | [Verizon Business SMB Holiday Survey infographic](https://www.verizon.com/about/nextgen/_next/public/news-smb-holiday-survey-english-infoGraphic.pdf) | **LinkedIn/newsletter post for RetailzPOS merchants, empathy-led.** "84% of small business owners say they'd take relief from even one holiday task if they could get it. If loyalty tracking or inventory counts are still eating your time by hand, that's exactly the kind of thing a system like RetailzPOS is supposed to take off your plate." Grounded in a real, dated 2026 survey, not an invented stat. |
+| 3 | **Cyber Monday is tomorrow (Nov 30) — the same Verizon survey found only 20% of small business owners expect Cyber Monday to meaningfully lift their sales, well behind Black Friday (25%) and Small Business Saturday (22%).** | [Verizon Business SMB Holiday Survey infographic](https://www.verizon.com/about/nextgen/_next/public/news-smb-holiday-survey-english-infoGraphic.pdf) | **Facebook/Instagram reassurance post for brick-and-mortar liquor/convenience owners, timed today as a lead-in to tomorrow.** "Cyber Monday is tomorrow, and most small business owners don't expect it to move the needle much for them — it's an online-retail day, not a corner-store day. Your traffic tomorrow will come the same way it always does: the regulars who walk in the door. Make sure they're all getting scanned." Reassurance framing, not FOMO — no deal/discount language. |
+
+---
+
+**Skipped / unconfirmed despite searching:** TikTok trend scan (Virlo) — "My moon my man couple montage" was already used in a prior brief (Nov 24); "Piggyback flip" and makeup-transition formats have no genuine retail angle. General "trending today" scan — no reliable, dated Nov 29 snapshot found. 2026 Small Business Saturday/Black Friday weekend results — not yet published; only 2025 figures exist, and those conflict across sources. Convenience/liquor-store trade news for today specifically — nothing dated to Nov 29 found; most results were months old. Standing hard-skips (Target Black Friday timing, the Toast bar-data mislabel, Blackout Wednesday, Buy Nothing Day) — not referenced today.
+
+**Compliance check:** none of the 3 kept ideas implies RetailzPOS's own pricing/discounts; idea #1 ties a dated observance to an existing feature with no overconsumption or underage-adjacent framing; ideas #2–3 are grounded in a single verifiably-2026-dated survey and stay in operational/reassurance framing, with zero alcohol/tobacco/CBD product content in either. Voice stays plain, owner-to-owner, and specific throughout.
