@@ -1,0 +1,17 @@
+---
+title: "RetailzPOS / Moolah Points — Daily Trending Topics Brief"
+subtitle: "November 30, 2026"
+---
+
+# Trending now — 2 topics with genuine brand angles
+
+| # | Trend | Source | Brand-twist content idea |
+|---|---|---|---|
+| 1 | **Giving Tuesday is tomorrow (Dec 1, 2026).** A Dec 2025 OnDeck/Censuswide survey (2,000 US consumers) found the average consumer spends $11,740/year shopping locally, with $2,298 of that going to groceries from independent vendors — about 1.5x the next-largest local category (restaurants); "helping the local economy" was shoppers' top reason (48.2%). | [OnDeck — What Consumers Think About Shopping Local](https://www.ondeck.com/?p=197761) | **Instagram/Facebook lead-in post, today, ahead of Giving Tuesday tomorrow.** "Giving Tuesday is tomorrow — and the average shopper already puts over $2,000 a year into independent stores just like yours. That's not charity, that's loyalty already happening. Make sure it's showing up in Moolah Points, not just at the register." A specific dollar-figure stat, distinct from the Nov 27 Small Business Saturday lead-in. |
+| 2 | **Computer Security Day, today (Nov 30, 2026)** — holiday season is a documented high-risk window for payment fraud: a 2025 AFP Payments Fraud and Control Survey found 79% of organizations experienced attempted or actual payment fraud in 2024. | [Citizens Bank, citing the 2025 AFP Payments Fraud and Control Survey](https://citizensbank.com/learning/top-business-cybersecurity-risks.aspx) | **LinkedIn/newsletter post for RetailzPOS/Patel Processing merchants, security-reassurance angle** — a different product lane than any loyalty post used this week. "It's Computer Security Day, and holiday season is exactly when payment fraud spikes — nearly 8 in 10 businesses reported attempted or actual payment fraud last year. If you're running on RetailzPOS and Patel Processing, that's exactly the kind of thing already built into how your payments are handled — worth a reminder, not just assumed." Stat honestly labeled as 2024 data from a 2025 survey, not presented as a 2026 figure. |
+
+---
+
+**Skipped / unconfirmed despite searching:** General "trending today" scan — no dated Nov 30 snapshot found; most recent live data was mid-November with no retail angle. Cyber Monday 2026 convenience/liquor-store sales figures — not yet published, since the day is still underway; only 2025 baselines exist. 2026 holiday chargeback/fraud-spike data — nothing 2026-dated found; used the independently-surveyed AFP figure instead, honestly labeled by its actual year. CivicScience's "57% likely to donate on Giving Tuesday" stat — real but donation-intent data, held to avoid diluting idea #1 with a competing stat. National Personal Space Day, Mason Jar Day, Mousse Day, Mississippi Day, Secondhand Sunday, and Stay Home Because You're Well Day (also today) — checked, no genuine angle for any. National Meth Awareness Day (also today) — real and dated, but deliberately excluded: no appropriate retail framing exists, and any tie-in to smoke/vape retail would risk reading as exploitative. Standing hard-skips (Target Black Friday timing, the Toast bar-data mislabel, Blackout Wednesday, Buy Nothing Day) — not referenced today.
+
+**Compliance check:** neither kept idea implies RetailzPOS's own pricing/discounts; idea #1 reframes a real local-spending stat toward loyalty capture, not a sales pitch, with no alcohol/tobacco/CBD content; idea #2 is a security-reassurance message grounded in an honestly-dated survey figure, with no regulated-product content at all.
