@@ -1,0 +1,18 @@
+---
+title: "RetailzPOS / Moolah Points — Daily Trending Topics Brief"
+subtitle: "December 4, 2026"
+---
+
+# Trending now — 3 topics with genuine brand angles
+
+| # | Trend | Source | Brand-twist content idea |
+|---|---|---|---|
+| 1 | **International Cabernet Franc Day falls today (Dec 4, 2026).** | [National Day Calendar](https://nationaldaycalendar.com/december/4) | **Instagram/Facebook varietal-specific post for liquor stores that carry Cabernet Franc.** "Today's International Cabernet Franc Day — if you've got a bottle or two on the shelf, worth a quick shelf-talker or Instagram shot today. A small, specific nudge for a varietal that doesn't always get its own moment." Pure merchandising framing, distinct from the Beaujolais Nouveau posts used earlier this season — skip entirely for stores that don't carry it. |
+| 2 | **NACS-cited data: average monthly per-store liquor sales have risen to $4,222, with RTD cocktails continuing to gain share in c-stores.** | [Convenience.org](https://www.convenience.org/stay-current/news/2026/april/7/4-rtd-cocktails-continue-to-see-demand_research) | **LinkedIn/newsletter benchmarking post for liquor/c-store owners.** "The average store now does about $4,222 a month in liquor sales, with RTD cocktails taking a growing slice of that. Worth checking where your own numbers land against that, and whether your RTD shelf space has kept up." A genuine industry benchmark, not a loyalty stat — a distinct product-mix angle. |
+| 3 | **Alchemer's 2026 Holiday Shopper Report (1,002 US shoppers) found the top holiday friction points are out-of-stock items (41%), hidden fees at checkout (32.3%), and slow checkout (30.6%).** | [Alchemer — 2026 Holiday Shopper Report](https://www.alchemer.com/?p=59789) | **LinkedIn/newsletter operational-readiness post.** "The #1 thing that sours a holiday shopper isn't price — it's walking in and finding the shelf empty, or waiting too long at the register. If inventory counts or checkout speed have been slipping during the rush, this is the data that says fix it now, not after the season." Distinct from Dec 2's loyalty-redemption-speed angle — this is general stocking/checkout friction, no loyalty-program framing. |
+
+---
+
+**Skipped / unconfirmed despite searching:** General "trending today" scan — no live, dated snapshot found. National Bartender Day, National Cookie Day, National Sock Day, National Dice Day, Faux Fur Friday, Wildlife Conservation Day (also today) — checked, no genuine angle for any (Bartender Day in particular serves on-premise bars, not off-premise liquor retail). RILA/Circana's "$1,500/year loyalty savings" stat — already used Nov 21, not repeated. Blackhawk Network's "half of shoppers plan to liquidate loyalty points" stat — too close to the Mastercard/Harris Poll redemption stat already used Dec 2, held to avoid redundancy. A Thanksgiving-specific loyalty-discount-request stat (36%) — now stale. 7-Eleven's Cinnamon Churro holiday iced cappuccino launch — a specific competitor's own promotion, not a generalizable trend. Pennsylvania LCB holiday store-hours posting — real but state-control-store-specific, held as too thin for its own post. TikTok trend scan — single-source/thin formats found, nothing kept.
+
+**Compliance check:** none of the 3 kept ideas implies RetailzPOS's own pricing/discounts; idea #1 is pure varietal-specific merchandising with no overconsumption framing, explicitly to be skipped for non-carrying stores; idea #2 is a neutral industry benchmark with no promotional framing; idea #3 is general stocking/checkout-friction data with zero alcohol/tobacco/CBD-specific claims. Voice stays plain, owner-to-owner, and specific throughout.
